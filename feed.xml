@@ -1,0 +1,901 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GEO Daily Report</title>
+  <subtitle>GEO Daily Report</subtitle>
+  <link href="https://daily.localgpt.net/" rel="alternate" type="text/html"/>
+  <link href="https://daily.localgpt.net/feed.xml" rel="self" type="application/atom+xml"/>
+  <id>https://daily.localgpt.net/</id>
+  <updated>2026-12-12T00:00:00Z</updated>
+  <entry>
+    <title>GEO 早报 2026-12-12</title>
+    <link href="https://daily.localgpt.net/2026-12-12-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-12-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-12-geo-daily/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-12</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;今日 GEO 无重大新增，附昨日趋势延续。&lt;/strong&gt; 检索窗口为 2026-12-11 09:00 至 2026-12-12 09:00（Asia/Singapore）。由于实时搜索返回结果噪声明显且大量过时，以下是“当前无法确认新的实时动态”，不是断言行业绝无新消息。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;重点动态&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;AI 搜索产品：过去 24 小时未能核实 Google AI Overviews/AI Mode、ChatGPT 搜索或 Perplexity 的 GEO 相关产品、引用机制更新。&lt;/strong&gt; 已抓取的 OpenAI 官方新闻索引所显示条目日期早于本窗口；这只能说明该页面当前呈现的条目较旧，不能证明没有其他发布。来源：&lt;a href=&quot;https://openai.com/news/company-announcements/&quot;&gt;OpenAI Recent News&lt;/a&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GEO 测量与方法：未检出可核实的当日新研究或方法论发布。&lt;/strong&gt; 搜索结果未形成可引用的一手研究证据，因此不把搜索噪声写成趋势变化。可继续按固定问题集跟踪答案出现率、引用域名、品牌提及和引荐流量，作为观察建议而非新闻结论。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;资本与创业公司：未检出可确认的当日融资、并购、IPO/上市或估值动态。&lt;/strong&gt; 由于搜索后端表现异常，结论为“未发现高可信新增”，不等于确认没有交易。Perplexity 官方首页仅作为产品入口核验，不能作为融资或发布证据：&lt;a href=&quot;https://www.perplexity.ai/&quot;&gt;Perplexity&lt;/a&gt;。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;对 Google AI Overviews/AI Mode、ChatGPT 搜索和 Perplexity 使用同一组商业意图问题，记录品牌被提及、引用来源域名与答案变化；与自然搜索点击分开观察。&lt;/li&gt;
+&lt;li&gt;持续关注 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI 等 GEO 可见度工具公司的官方公告及可信融资报道；本次没有可确认的新交易信号。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;过去 24 小时未发现高可信新增融资/上市动态。&lt;/strong&gt; 本轮检索没有返回可核实的公司公告、投资机构公告、交易所/监管文件或高可信媒体报道，故不报告具体轮次、金额、估值或投资人。融资专项搜索结果夹杂无关及过时页面，交叉验证不足；结论可信度低，属于受检索质量限制的“未发现”。可持续跟踪 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI，以及 BrightEdge、Semrush、Ahrefs、Similarweb、Yext、Conductor、Botify 的 AI 搜索可见度产品与商业化动作。已核验的官方入口：&lt;a href=&quot;https://openai.com/news/company-announcements/&quot;&gt;OpenAI 新闻索引&lt;/a&gt;；&lt;a href=&quot;https://www.perplexity.ai/&quot;&gt;Perplexity 官网&lt;/a&gt;。这些页面不构成融资信息的独立佐证。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;检索窗口：&lt;/strong&gt; 2026-12-11 09:00—2026-12-12 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;搜索后端：&lt;/strong&gt; 使用默认 &lt;code&gt;web_search&lt;/code&gt;，共 6 次不同英文查询，涵盖 GEO 公司融资、AI 搜索可见度公司交易、Google AI 搜索、ChatGPT 搜索、Perplexity 更新及 GEO 测量研究。国际主题未改用中文泛搜。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fallback 与失败：&lt;/strong&gt; 搜索结果明显噪声、重复或过时（包括不相关条目及较早年份页面），按规则停止重复搜索；尝试发现 Tavily/SearXNG 补充搜索能力，但本会话没有可调用的补充搜索工具。未使用 terminal/curl/browser 进行搜索。&lt;code&gt;web_extract&lt;/code&gt; 成功抓取 4 个 URL：OpenAI 首页、OpenAI 新闻索引、Perplexity 首页、Google 首页；后两者及 OpenAI 首页并非 GEO 新闻的有效证据。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;来源数量与交叉验证：&lt;/strong&gt; 成功提取 4 个页面，涉及 3 个域名；其中与本报内容相关的官方新闻索引仅有 OpenAI 单一域名，未获得 GEO 行业事件的独立、高可信来源。交叉验证不足，因此不把未检出表述为确定无事，也不将历史页面当作本日新闻。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-11</title>
+    <link href="https://daily.localgpt.net/2026-12-11-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-11-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-11-geo-daily/</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-11</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;检索窗口：2026-12-10 09:00—2026-12-11 09:00（Asia/Singapore）。今日 GEO 无重大新增，附昨日趋势延续。可核验的当日新公告不足；以下平台内容仅为入口状态观察，不视作产品更新。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日动态&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Google AI Mode：入口可见，未确认窗口内有新变化。&lt;/strong&gt; Google 首页页面快照显示 AI Mode 入口，但没有对应的 GEO、AI Overviews 引用机制或排名变化公告。此项只说明页面当前呈现，不构成新动态或发布证据。来源：&lt;a href=&quot;https://www.google.com/&quot;&gt;Google 首页&lt;/a&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;ChatGPT 搜索：页面保留 Web search 操作入口，未检出新发布说明。&lt;/strong&gt; ChatGPT 未登录页面显示 Web search 功能入口；页面本身不能证明搜索或引用规则在过去 24 小时发生变化。来源：&lt;a href=&quot;https://chatgpt.com/&quot;&gt;ChatGPT 首页&lt;/a&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;趋势续报（非今日新增）：OtterlyAI × PR Volt 将可见度数据接入公关工作流。&lt;/strong&gt; 双方 12 月 9 日宣布技术合作，PR Volt SaaS 仪表盘整合媒体外联、报道与 AI 搜索洞察；厂商称可据 ChatGPT、Claude、Google AI Overviews、Perplexity 等引用来源辅助媒体策略。该公告属于昨日趋势延续，不计入本窗口新增；效果和客户结果尚无独立验证。来源：&lt;a href=&quot;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&quot;&gt;PRNewswire 公告&lt;/a&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;观察 PR Volt 与 OtterlyAI 是否披露集成覆盖面、引用数据口径及可量化效果；目前公告未披露独立成效数据。&lt;/li&gt;
+&lt;li&gt;继续关注 AI 可见度监测与公关/媒体执行的工作流整合是否形成可验证商业化信号。&lt;/li&gt;
+&lt;li&gt;GEO 相关创业公司的融资、并购与上市信息需等待公司、投资方或监管文件等可靠来源确认。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。当前检索未能确认 GEO、AI Search、LLM visibility 相关公司的融资、并购、IPO/上市、估值变化或投资人交易信号；这是有限检索下的未检出，不代表可断言市场没有交易。唯一核验到的相关创业公司信息为 OtterlyAI–PR Volt 技术合作，公告未披露融资、估值或交易金额，不能视为资本事件。来源：&lt;a href=&quot;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&quot;&gt;PRNewswire 公告&lt;/a&gt;。可信度：合作内容可从公告页面核验；全市场“无新增”的结论可信度有限，缺少融资数据库、投资方或独立媒体交叉验证。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;检索窗口：&lt;/strong&gt; 2026-12-10 09:00 至 2026-12-11 09:00（Asia/Singapore，过去 24 小时）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;搜索后端与 fallback：&lt;/strong&gt; 使用默认 &lt;code&gt;web_search&lt;/code&gt;；没有可调用的本地 SearXNG 专用工具。搜索结果出现主题错配（如基因表达 GEO）、陈旧页面、重复和噪声后，按规则停止相似查询。查找 Tavily 等补充搜索工具未发现可调用项；未发生可用的补充后端 fallback，也没有模型云端搜索能力可用。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;调用与抓取：&lt;/strong&gt; 共 5 次 &lt;code&gt;web_search&lt;/code&gt; 调用；&lt;code&gt;web_extract&lt;/code&gt; 提取 4 个不同 URL，均返回页面内容。没有重复尝试同一查询或 URL。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;来源数量与交叉验证：&lt;/strong&gt; 共 4 个已提取 URL、3 个主要域名（google.com、chatgpt.com、prnewswire.com；另有 OpenAI 官方页面属于同一组织域系）。当日平台观察来自官方页面快照，但不能验证页面变化时间；创业合作仅有 PRNewswire 新闻稿这一条可核验报道，缺少双方官方公告或独立媒体交叉证实。来源数量有限，结论强度相应下调。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;主要限制：&lt;/strong&gt; 搜索结果未能提供过去 24 小时内可靠、具日期的 GEO 新闻；资本市场结论为未检出而非确定无事件。OpenAI 官方首页快照显示的产品更新日期较早，不作为本窗口新消息。&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI 官方首页&lt;/a&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_4&quot;&gt;来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.google.com/&quot;&gt;Google 首页&lt;/a&gt;（AI Mode 入口页面观察）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://chatgpt.com/&quot;&gt;ChatGPT 首页&lt;/a&gt;（Web search 入口页面观察）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&quot;&gt;PR Volt 与 OtterlyAI 合作公告，PRNewswire，2026-12-09&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI 官方首页&lt;/a&gt;（用于核对公开页面上的产品更新日期，不作为当日 GEO 动态）&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-10</title>
+    <link href="https://daily.localgpt.net/2026-12-10-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-10-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-10-geo-daily/</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-10</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;检索窗口：2026-12-09 09:00 至 2026-12-10 09:00（Asia/Singapore）。窗口内仅核验到一项新的 GEO 商业化动态；以下从产品、工作流和资本信号拆解同一公告，不代表三条独立新闻。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日动态&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;OtterlyAI 与 PR Volt 打通媒体公关和 AI 搜索可见度。&lt;/strong&gt; 双方于 12 月 9 日宣布技术合作：PR Volt 将 OtterlyAI 可见度数据整合进 SaaS 仪表盘，把 PR 外联、媒体报道与 AI 搜索洞察放在同一工作流；OtterlyAI 则将 PR Volt 纳入推荐功能并列为技术合作伙伴。公告时间为美东 12 月 9 日 08:37，对应新加坡时间 12 月 9 日 21:37，落在本次窗口内。来源：&lt;a href=&quot;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&quot;&gt;PRNewswire / PR Volt 公告&lt;/a&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;商业化重心从“看见引用”推进至“用引用指导媒体行动”。&lt;/strong&gt; 公告称系统可识别 ChatGPT、Claude、Google AI Overviews 与 Perplexity 引用的出版物，供 PR 团队调整媒体外联和客户报告。值得关注的是监测数据与执行渠道能否闭环；目前这只是厂商披露的产品路径，尚无独立成效数据或第三方验证。来源同上。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;平台层变化：本窗口没有足够证据确认新的搜索/引用机制公告。&lt;/strong&gt; 搜索结果质量不稳定，不能据此断言 Google、OpenAI、Perplexity 等平台“没有更新”；本期只报告可访问且核验成功的公告。来源质量限制见下文。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;关注双方是否披露集成正式可用范围、覆盖平台与引用数据口径，以及 PR 外联对 AI 答案提及/引用的可量化影响。&lt;/li&gt;
+&lt;li&gt;关注 OtterlyAI 等 AI 搜索可见度工具的渠道合作是否形成可披露的收入、融资或并购信号。合作公告未披露交易金额、估值或融资条件。&lt;/li&gt;
+&lt;li&gt;对 Google AI Mode/AI Overviews、ChatGPT 搜索等平台变化保持待核状态；本次检索不足以作“无更新”结论。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。检索未能确认 GEO / AI 搜索可见度相关公司的新融资、IPO/上市、并购或估值变动；这是受搜索质量限制的“未检出”，不等于市场确定没有交易。唯一核验到的 OtterlyAI–PR Volt 公告是技术合作，未披露融资、交易金额或估值，不能作为资本事件。来源：&lt;a href=&quot;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&quot;&gt;PRNewswire / PR Volt 公告&lt;/a&gt;。可信度判断：公告内容可从新闻稿页面核验；但它不能支撑更广泛的“全市场无融资”判断，资本市场结论可信度受检索覆盖限制。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;时间窗口：&lt;/strong&gt; 2026-12-09 09:00—2026-12-10 09:00（Asia/Singapore，过去 24 小时）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;搜索后端与 fallback：&lt;/strong&gt; 使用默认 &lt;code&gt;web_search&lt;/code&gt;；其结果报告本地 SearXNG（&lt;code&gt;[http://searxng.local&lt;/code&gt;）超时。一次调用由](http://searxng.local`）超时。一次调用由) Exa/keyless fallback 返回结果。之后结果出现陈旧页面、主题错配和噪声，按规则停止重复尝试相似查询。尝试查找 Tavily 专用工具时没有发现可调用的匹配工具。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;调用与抓取：&lt;/strong&gt; 共进行 8 次 &lt;code&gt;web_search&lt;/code&gt; 调用；对 1 个候选 URL 使用 &lt;code&gt;web_extract&lt;/code&gt;，成功提取 1 个页面。未引用提取失败或页面内容为空的 URL。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;来源数量与交叉验证：&lt;/strong&gt; 仅 1 个独立来源 URL：PRNewswire 发布的 PR Volt 公告。公告内容可核验，但没有找到独立媒体或另一方官方页面交叉证实，故将其作为单一来源，并限制结论强度。搜索结果对其他产品/平台动态与融资事项不足以支持确认。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;限制：&lt;/strong&gt; 本期资讯面较窄；平台更新和资本市场结论均为有限检索下的未检出，不应解读为全行业确定无新消息。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_4&quot;&gt;来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;PR Volt 与 OtterlyAI 技术合作公告，PRNewswire，2026-12-09：&lt;a href=&quot;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&quot;&gt;https://www.prnewswire.com/news-releases/pr-volt-and-otterlyai-partner-to-connect-earned-media-with-ai-search-visibility-302961439.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-09</title>
+    <link href="https://daily.localgpt.net/2026-12-09-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-09-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-09-geo-daily/</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-09</summary>
+    <content type="html">
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;检索窗口为 Asia/Singapore 时间 2026-12-08 09:00 至 2026-12-09 09:00。今日 GEO 无重大新增，附昨日趋势延续：在搜索结果质量偏弱的情况下，仅核实到一篇标注为 12 月 8 日的实务文章，讨论 AI 搜索曝光的组合测量；未能独立确认 Google、ChatGPT、Perplexity 等平台在窗口内有新发布或引用机制变更。以下方法观察不等同于平台公告或经独立验证的研究结论。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-geo&quot;&gt;1. 新近实务文章把 GEO 评估拆为可重复测量的多项指标&lt;/h3&gt;
+&lt;p&gt;ANGLIA 的文章（搜索结果标注 2026-12-08；抓取正文未显示发布日期）建议固定一组品牌、品类及长尾问题，定期在不同 AI 助手中记录品牌是否出现及引用情况；再结合 Search Console 曝光/点击率、品牌词趋势和新客户来源访谈，观察回答引擎曝光是否转化为可见流量或业务线索。该做法是从“提及”走向“曝光—访问—转化”评估的实践建议，尚非独立实验验证。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://www.anglia.com.hk/zh-hans/article/ai-citation-tracking-measurement/&quot;&gt;AI 引用率量化追踪：如何评估网站在 AI 搜寻中的曝光程度&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;2-ai&quot;&gt;2. 观察重点：把 AI 提及与真实点击、转化分开记录&lt;/h3&gt;
+&lt;p&gt;文章指出 AI 回答可能提及网站却不带来点击，建议以固定题目、固定周期持续采样，并同步观察 Search Console 曝光与 CTR、品牌词变化及客户访谈。操作上应保留平台、查询、采样时间和答案/引用证据，避免把单次回答或“曝光升、CTR 降”的相关性直接当作 AI 引用的因果证明。&lt;/p&gt;
+&lt;p&gt;来源同上；这是单一实务来源的观察，不构成对 Google Search Console 现有报告能力或因果关系的官方确认。&lt;/p&gt;
+&lt;h3 id=&quot;3-geo&quot;&gt;3. GEO 工具商业化仍可跟踪，但本文不是新产品发布&lt;/h3&gt;
+&lt;p&gt;该文提及 Otterly.ai、Profound、HubSpot AI Search、BrightEdge AI Insights 等作为不同规模团队可选的监测工具，并建议低流量阶段先用手动抽样。文章没有披露新的产品功能、价格变更、合作或业绩数据，因此只能作为工具链定位的趋势续报，不能写成当日产品新闻。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://www.anglia.com.hk/zh-hans/article/ai-citation-tracking-measurement/&quot;&gt;ANGLIA 实务文章&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。对 GEO / AI Search visibility 相关公司融资、并购、IPO/上市、估值变化及投资人观点，本轮没有获取到公司或投资机构公告、监管/交易所文件、可信财经媒体或交易数据库的窗口内证据；也没有足够材料核实观察名单公司的资本事件。可信度判断：这是“本轮未检出”，不是确认市场没有交易；搜索结果噪声使结论置信度偏低。值得跟踪的商业化问题是 Profound、Otterly.AI 等监测产品能否把引用/提及报告进一步连接到可复核的点击、线索和收入归因；此为趋势观察，不是融资消息。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;为品牌与品类问题建立固定查询集，按平台和时间留存答案、引用、曝光、点击及转化，先形成可复测基线。&lt;/li&gt;
+&lt;li&gt;将 Search Console 指标变化视为相关信号而非因果证据；通过客户来源访谈与站内转化数据补足归因。&lt;/li&gt;
+&lt;li&gt;继续观察 Profound、AthenaHQ、Peec AI、Otterly.AI 等公司的官方产品/融资披露；今天没有足够证据确认资本事件。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-12-08 09:00—2026-12-09 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;搜索后端：通用 &lt;code&gt;web_search&lt;/code&gt; 共调用 5 次，主要使用英文检索词；针对 GEO/AI 搜索变化、Google、ChatGPT/Perplexity 及融资/创业公司主题检索。结果多为无关首页、旧信息或重复噪声，相关性明显不足，故标记该后端本轮异常，不再重复相同查询。&lt;/li&gt;
+&lt;li&gt;Fallback：查询可用补充搜索工具后，未发现可调用的 Tavily 或独立 SearXNG 搜索工具；本轮没有可靠的独立搜索 fallback。没有使用 terminal/curl/browser 搜索。&lt;/li&gt;
+&lt;li&gt;页面提取：&lt;code&gt;web_extract&lt;/code&gt; 提取 2 个不同 URL，均返回正文：ANGLIA 实务文章（与 GEO 相关，搜索结果标注 2026-12-08）及 OpenAI 官网首页。OpenAI 首页展示的最近产品条目为 2026-11-17，早于窗口；它不作为本日报新动态。来源共 2 个域名，但只有 1 个与本主题直接相关且标注窗口内日期的来源。&lt;/li&gt;
+&lt;li&gt;交叉验证限制：当前 GEO 测量观察仅由 ANGLIA 单一实务文章支撑，没有独立媒体或官方公告交叉验证；未取得窗口内平台变更、融资、并购或上市的可靠来源。结论需按低置信度理解，不能据此断言行业无其他动态。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_5&quot;&gt;参考来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ANGLIA，AI 引用率量化追踪：如何评估网站在 AI 搜寻中的曝光程度：&lt;a href=&quot;https://www.anglia.com.hk/zh-hans/article/ai-citation-tracking-measurement/&quot;&gt;https://www.anglia.com.hk/zh-hans/article/ai-citation-tracking-measurement/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI 官网首页（用于检查官方页面近期条目，非窗口内新闻）：&lt;a href=&quot;https://openai.com/&quot;&gt;https://openai.com/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-08</title>
+    <link href="https://daily.localgpt.net/2026-12-08-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-08-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-08-geo-daily/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-08</summary>
+    <content type="html">
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;过去 24 小时（Asia/Singapore：2026-12-07 09:00 至 2026-12-08 09:00）未能核实 GEO 领域有新的重大产品发布、引用机制调整或资本事件。今日 GEO 无重大新增，附昨日趋势延续。当前结论是“未发现可确认事件”，不代表绝对没有动态；搜索结果质量不足，已降低结论强度。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1&quot;&gt;1. 当日动态：没有可核验的窗口内新发布&lt;/h3&gt;
+&lt;p&gt;本轮英文检索没有返回可核实的过去 24 小时 AI 搜索/GEO 新闻。复核官方页面时，Google Search Central 相关博客显示近期可见条目为 12 月 1 日；OpenAI 新闻页和产品发布说明显示的最新条目分别为 12 月 2 日、11 月 17 日，均不在本次窗口内。因此不把这些旧条目包装成今日新闻，也不能据此断言整个行业没有发布。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/the-ai-search-conversation&quot;&gt;Google Search Central 文章归档&lt;/a&gt;；&lt;a href=&quot;https://openai.com/news/company-announcements/&quot;&gt;OpenAI 新闻页&lt;/a&gt;；&lt;a href=&quot;https://openai.com/products/release-notes/&quot;&gt;OpenAI 产品发布说明&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;2-24-geo&quot;&gt;2. 趋势续报（历史资料，非过去 24 小时新闻）：GEO 评估从“提及”走向可测曝光与点击&lt;/h3&gt;
+&lt;p&gt;Google 于 12 月 1 日发布的说明延续了 Search Console 对生成式 AI 搜索可见度的衡量方向：报告新增 AI 搜索曝光与 impression share，并提供 clicks、CTR；内容建议强调独特的一手经验、图像/视频等多模态内容，以及在相关社区中真实参与。对品牌方而言，可将“被展示/引用”与访问及转化分开追踪，避免只看单一提及率。这是昨日及近期趋势的延续，不是今日新增功能。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/the-ai-search-conversation&quot;&gt;Google Search Central：How to be heard within the AI search conversation（2026-12-01）&lt;/a&gt;；&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/search-generative-ai-insights&quot;&gt;Search Console AI 搜索表现更新&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 资本市场/创业公司信号：本轮未检出可确认交易&lt;/h3&gt;
+&lt;p&gt;对 GEO、AI Search visibility 相关新兴公司融资、并购、IPO/上市及估值变化，过去 24 小时未发现高可信新增融资/上市动态。本轮没有取得相关企业、投资方、监管文件或高可信媒体报道的有效证据；由于搜索质量受限，这只是“未检出”，不能外推为确认无交易。&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。针对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI、Writesonic、BrightEdge、Semrush、Ahrefs、Similarweb、Yext、Conductor、Botify 等观察名单，本轮未取得可引用的公司/投资机构公告、监管披露或可信媒体报道，故不列未经核验的交易金额、估值或上市传闻。可信度判断：对“本轮未发现”的表述为低至中等；搜索结果噪声限制了覆盖面，不能视为市场无交易的证明。值得跟踪的方向仍是监测工具能否从品牌提及/引用面板，进一步提供可复核的曝光、点击、转化和归因数据；这是趋势观察，不是新增投资事件。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;继续观察 Google Search Console 的 AI 查询组、impression share、clicks 与 CTR 是否扩大开放，并核对自有站点是否具备相应报告。&lt;/li&gt;
+&lt;li&gt;GEO 基线按平台、查询组和采样时点记录，区分引用、曝光、点击与转化；对生成式回答保持重复采样，降低单次波动误判。&lt;/li&gt;
+&lt;li&gt;留意 Profound、AthenaHQ、Peec AI 等公司的官方融资披露和产品商业化进展；今日没有足够证据支持资本事件判断。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-12-07 09:00—2026-12-08 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;搜索后端：本轮调用 web_search 4 次，英文查询为主，覆盖 GEO/AI 搜索动态、Google AI 搜索、ChatGPT/Perplexity 等产品变化及创业公司融资。&lt;/li&gt;
+&lt;li&gt;失败与限制：搜索调用虽返回结果，但结果噪声明显、相关性弱，且多为首页、旧条目或无关内容；按规则将该后端标记为异常，未重复相同查询。工具目录未提供可调用的 Tavily、独立 SearXNG 搜索或其他补充网页搜索工具，因此没有可靠 fallback；未使用 terminal/curl/browser 搜索。&lt;/li&gt;
+&lt;li&gt;提取：共提取 8 个不同 URL，均成功返回正文；主要相关页面来自 Google Search Central 与 OpenAI 官方站点。提取页面中最新可见的 Google AI 搜索说明为 2026-12-01，OpenAI 新闻索引最新为 2026-12-02，发布说明为 2026-11-17，均早于本窗口。&lt;/li&gt;
+&lt;li&gt;来源数量与交叉验证：8 个成功提取页面、4 个域名（developers.google.com、openai.com、google.com、chatgpt.com）；其中与本主题直接相关的官方信息主要来自 Google 与 OpenAI 两个发布主体。当前没有第三方媒体、交易数据库或企业/投资方公告交叉验证窗口内的新事件；搜索噪声令融资/上市结论尤其有限。&lt;/li&gt;
+&lt;li&gt;本报将 12 月 1 日 Google 指南明确标注为历史趋势续报；未把检索结果中的旧内容作为当日新闻。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_5&quot;&gt;参考来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Google Search Central，How to be heard within the AI search conversation（2026-12-01）：&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/the-ai-search-conversation&quot;&gt;https://developers.google.com/search/blog/2026/12/the-ai-search-conversation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Google Search Central，Search generative AI 与 property group 表现更新：&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/search-generative-ai-insights&quot;&gt;https://developers.google.com/search/blog/2026/12/search-generative-ai-insights&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI Newsroom：&lt;a href=&quot;https://openai.com/news/company-announcements/&quot;&gt;https://openai.com/news/company-announcements/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI Release Notes：&lt;a href=&quot;https://openai.com/products/release-notes/&quot;&gt;https://openai.com/products/release-notes/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-07</title>
+    <link href="https://daily.localgpt.net/2026-12-07-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-07-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-07-geo-daily/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-07</summary>
+    <content type="html">
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;过去 24 小时（Asia/Singapore：2026-12-06 09:00 至 2026-12-07 09:00）未能核实 GEO 领域有新的重大产品发布、引用机制调整或资本事件。今日 GEO 无重大新增，以下为近几日趋势续报；这些历史资料不应误读为本窗口新新闻。检索结果质量受限，结论表示“未发现可确认事件”，不代表绝对没有动态。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-google-ai-search-console&quot;&gt;1. 趋势续报：Google 将 AI 搜索表现纳入 Search Console 的可观测指标&lt;/h3&gt;
+&lt;p&gt;Google 于 12 月 1 日公布 Search Console 更新：新增生成式 AI 查询组与分档 impression share，并为 AI 搜索表现报告增加 clicks、CTR；另支持平台属性报告及关联 property groups 汇总。查询组与 impression share 功能正逐步向部分属性推出。该更新早于本次窗口，不是今日发布，但为 GEO 从“提及/引用监测”走向曝光与点击度量提供官方数据入口。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/search-generative-ai-insights&quot;&gt;Google Search Central：Search Console AI 搜索表现更新（2026-12-01）&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;2-ai&quot;&gt;2. 趋势续报：AI 搜索流量表现必须分行业、页面类型拆解&lt;/h3&gt;
+&lt;p&gt;Siege Media 于 12 月初发布 143 个网站分析：其样本中秋季 AI 点击中位数较夏季约增 1%，同期常规 Google 搜索点击下降 14%；但整体 AI CTR 仍低于非 AI 搜索，且不同页面类型差异明显。Search Engine Land 对 1,000 个网站的第三方估算则显示，AI 搜索访问量与自然搜索访问量的中位比约为 2.27:100，行业和网站角色差异大。两项研究窗口、来源和样本不同，不能直接横向拼接；它们共同提示应按行业、页面类型和转化目标设基准，而非套用单一 GEO 平均值。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://www.siegemedia.com/research/google-ai-ctr&quot;&gt;Siege Media：Google AI CTR 143 站研究&lt;/a&gt;；&lt;a href=&quot;https://searchengineland.com/ai-search-traffic-by-industry-502977&quot;&gt;Search Engine Land：AI 搜索流量行业比较&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 方法论续报：引用率不是跨平台可直接比较的“份额”&lt;/h3&gt;
+&lt;p&gt;arXiv 于 11 月 26 日提交的研究指出，AI 可见度指标会同时受查询集、引擎子查询、采集路径、时点与重复抽样影响；若要区分真实变化和抽样噪声，每个查询、每个时点至少需要重复抽样。作者不声称 GEO 操作会导致排名或引用提升。对企业而言，监测报告应公开平台、提示词集、采集频率、重复次数和置信区间，避免把不同工具的分数当作可比 KPI。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://arxiv.org/abs/2611.36697&quot;&gt;arXiv：Measuring AI Search Visibility for AEO and GEO&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI、Writesonic 等 GEO/AI 搜索可见度公司，本轮未取得可核验的公司或投资机构公告、监管披露或高可信新闻报道来支持新增融资、并购、IPO、估值变化。由于搜索后端异常且结果噪声较高，此结论可信度有限，不等于确认市场没有交易。&lt;/p&gt;
+&lt;p&gt;趋势续报：Semrush 的 AI Visibility Index 产品页展示了跨平台、行业、市场的品牌提及与引用来源追踪，以及提及和引用的区分；页面所述 2026 H2 研究于 2026 年 10 月发布。它可作为大型 SEO 工具商产品化方向的观察样本，但不是今日新增产品或融资事件。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://ai-visibility-index.semrush.com/&quot;&gt;Semrush AI Visibility Index&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;检查自有 Search Console 属性是否已获得 AI 查询组 / impression share 报告；将 AI 点击、CTR 与传统自然搜索分开记录，并注明灰度覆盖状态。&lt;/li&gt;
+&lt;li&gt;以同一提示词集、同一引擎及重复采样建立 GEO 基线；优先看提及、引用、点击和转化之间的关系，避免只追单一可见度分数。&lt;/li&gt;
+&lt;li&gt;继续观察 Profound、AthenaHQ、Peec AI 等公司的客户增长、产品定价与一手融资披露；本次没有足够证据支持新增资本市场结论。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-12-06 09:00—2026-12-07 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;搜索后端：共调用 web_search 7 次，英文查询为主；配置的本地 SearXNG 多次连接超时，web_search 自动由无密钥备用层返回结果。搜索结果出现泛化噪声、旧资料及重复内容，未发现可核实的窗口内 GEO 新闻。&lt;/li&gt;
+&lt;li&gt;Fallback：已检查可用的延迟工具目录，未发现 Tavily 或独立补充搜索工具；环境中没有可调用的其他云端网页搜索工具。因此未把低质量结果包装成当日事实。&lt;/li&gt;
+&lt;li&gt;提取：共提取 6 个不同 URL，均返回正文：Google Search Central、Siege Media、Search Engine Land、arXiv、First Page Sage、Semrush。页面均成功提取；其中可用于趋势参考的内容发布时间在 2026-12-01、12-02、12-03、11-30、11-26 或 10 月，均不属于过去 24 小时。&lt;/li&gt;
+&lt;li&gt;失败与限制：SearXNG 连接超时；备用搜索结果有明显噪声、时效性不足。融资/上市检索未获得有效一手或高可信报道，因此资本市场结论只能表述为“未发现”。&lt;/li&gt;
+&lt;li&gt;来源数量与交叉验证：6 个独立域名页面可读取；Google 产品变化有官方来源确认。流量和点击趋势来自两家不同出版方的样本研究，口径与方法不同，结论仅作趋势参考；GEO 指标可比性来自 arXiv 研究。没有任何来源确认窗口内新事件，故交叉验证不足以支持“当日发生”类报道。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_5&quot;&gt;参考来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Google Search Central，Search Console AI 报告更新（2026-12-01）：&lt;a href=&quot;https://developers.google.com/search/blog/2026/12/search-generative-ai-insights&quot;&gt;https://developers.google.com/search/blog/2026/12/search-generative-ai-insights&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Siege Media，Google AI CTR Benchmarks：&lt;a href=&quot;https://www.siegemedia.com/research/google-ai-ctr&quot;&gt;https://www.siegemedia.com/research/google-ai-ctr&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Search Engine Land，AI search traffic by industry：&lt;a href=&quot;https://searchengineland.com/ai-search-traffic-by-industry-502977&quot;&gt;https://searchengineland.com/ai-search-traffic-by-industry-502977&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;arXiv，Measuring AI Search Visibility for AEO and GEO（提交于 2026-11-26）：&lt;a href=&quot;https://arxiv.org/abs/2611.36697&quot;&gt;https://arxiv.org/abs/2611.36697&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;First Page Sage，AI Impression Share Benchmarks（最后更新 2026-12-02）：&lt;a href=&quot;https://firstpagesage.com/seo-blog/ai-impression-share-benchmarks&quot;&gt;https://firstpagesage.com/seo-blog/ai-impression-share-benchmarks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Semrush AI Visibility Index：&lt;a href=&quot;https://ai-visibility-index.semrush.com/&quot;&gt;https://ai-visibility-index.semrush.com/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-06</title>
+    <link href="https://daily.localgpt.net/2026-12-06-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-06-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-06-geo-daily/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-06</summary>
+    <content type="html">
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;过去 24 小时（Asia/Singapore：2026-12-05 09:00 至 2026-12-06 09:00）未检索到足够高可信、可核验的 GEO 重大新增。今日应将“无新增”视为信息质量结论，而不是把搜索结果中的旧页面或泛 AI 内容包装成新闻。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-google-ai-overviews-ai-mode-24&quot;&gt;1. Google AI Overviews / AI Mode：未确认过去 24 小时产品公告&lt;/h3&gt;
+&lt;p&gt;公开检索未返回可核验的 Google 官方更新；仅保留 Google 搜索入口作为后续观察入口，不能据此推断排名、引用机制或覆盖范围发生变化。
+来源：&lt;a href=&quot;https://www.google.com/&quot;&gt;Google Search&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;2-chatgpt-24&quot;&gt;2. ChatGPT 搜索与引用：未确认过去 24 小时重大变化&lt;/h3&gt;
+&lt;p&gt;OpenAI 官方站点的可见结果未显示与 GEO 直接相关的新公告。当前不应据此调整引用策略；继续观察官方产品与发布页面。
+来源：&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;3-perplexity-24&quot;&gt;3. Perplexity：未确认过去 24 小时引用机制或商业产品变化&lt;/h3&gt;
+&lt;p&gt;检索结果仅能确认 Perplexity 的答案引擎入口，未取得具体公告或可交叉验证的机制变化。
+来源：&lt;a href=&quot;https://www.perplexity.ai/&quot;&gt;Perplexity&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。针对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI、Writesonic 及相关 AI SEO/搜索可见度公司，本轮检索未获得公司公告、投资机构公告、监管文件或高可信媒体报道作为新增事件依据。结论可信度：中等偏低（搜索后端质量受限），不代表市场绝对没有交易或融资。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;直接检查 Google、OpenAI、Perplexity 官方发布页是否出现延迟收录的产品公告。&lt;/li&gt;
+&lt;li&gt;继续关注 GEO 监测公司的客户增长、定价和融资披露；在缺乏一手材料前，不把行业传闻计入趋势判断。&lt;/li&gt;
+&lt;li&gt;建立按平台记录“被引用率、引用来源类型、答案稳定性”的日级基线，避免仅用传统排名替代 AI 搜索可见度指标。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-12-05 09:00—2026-12-06 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;实际搜索后端：默认 web_search；未使用额外搜索后端或模型自带云端搜索。&lt;/li&gt;
+&lt;li&gt;Fallback：未发生后端切换；但结果质量明显受限，出现泛化、噪声和旧内容混杂，后续查询未继续重复扩张。&lt;/li&gt;
+&lt;li&gt;失败与限制：英文日期限定查询多次返回无关结果；未能从检索结果中取得足够的一手新闻页面正文，因此不把搜索摘要当作产品事实。&lt;/li&gt;
+&lt;li&gt;来源数量：3 个可保留的官方入口 URL（Google、OpenAI、Perplexity）；没有可用于确认当日动态的独立新闻正文来源。&lt;/li&gt;
+&lt;li&gt;交叉验证：不足。本文明确采用“未确认新增”结论，未将历史资料冒充过去 24 小时新闻。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-05</title>
+    <link href="https://daily.localgpt.net/2026-12-05-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-05-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-05-geo-daily/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-05</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;过去 24 小时窗口：2026-12-04 09:00 至 2026-12-05 09:00（Asia/Singapore）。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;今日 GEO 无重大新增，附趋势延续。过去 24 小时内，未检索到足以由官方公告或高可信媒体核验的 Google AI Overview/AI Mode、ChatGPT 搜索引用、Perplexity、Claude、Gemini 或 Bing/Copilot 重大产品变化。当前更重要的工作不是追逐未经核实的“算法更新”，而是继续建立跨平台、可复现的品牌提问与引用监测基线。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1&quot;&gt;1. 未确认新的平台级搜索或引用机制变更&lt;/h3&gt;
+&lt;p&gt;搜索结果未提供可核验的当日 Google、OpenAI 或 Perplexity 产品公告；因此不把搜索摘要、第三方博客或模型常识写成新闻。Google 官方入口可作为后续公告核验起点：&lt;a href=&quot;https://www.google.com/&quot;&gt;https://www.google.com/&lt;/a&gt;；OpenAI 官方入口：&lt;a href=&quot;https://openai.com/&quot;&gt;https://openai.com/&lt;/a&gt;。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;结论：今天不应据此调整 robots、结构化数据或内容生产策略。&lt;/li&gt;
+&lt;li&gt;建议：保存各平台同一组商业问题的答案、引用 URL、品牌出现位置和答案日期，等待官方变化后再做前后对照。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;2-geo&quot;&gt;2. GEO 测量仍应从“排名”转向“答案中的可见度”&lt;/h3&gt;
+&lt;p&gt;在没有新平台公告的窗口，延续观察重点：品牌是否被提及、是否被引用、引用是否来自第一方页面、回答是否准确，以及不同提示词和地区是否稳定。单一平台截图不足以证明可见度改善。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;结论：把“被引用率、正确率、来源质量、竞品共现率”作为日常指标，比追逐单次答案更可靠。&lt;/li&gt;
+&lt;li&gt;参考：OpenAI 官方产品与研究入口 &amp;lt;&lt;a href=&quot;https://openai.com/&quot;&gt;https://openai.com/&lt;/a&gt;&amp;gt;；Google 搜索入口 &amp;lt;&lt;a href=&quot;https://www.google.com/&quot;&gt;https://www.google.com/&lt;/a&gt;&amp;gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 资本市场/创业公司信号：暂无高可信新增&lt;/h3&gt;
+&lt;p&gt;在过去 24 小时检索范围内，未发现 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI 及相关 AI SEO/搜索可见度公司新的可核验融资、并购、IPO/上市或估值公告。该结论受搜索后端质量限制，不代表不存在未被索引的交易消息。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;结论：暂不调整对 GEO 工具链商业化格局的判断。&lt;/li&gt;
+&lt;li&gt;后续优先核验公司公告、投资方公告、SEC/交易所文件及 Reuters、TechCrunch 等独立来源。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;对核心品牌问题做跨 ChatGPT、Google AI 搜索和 Perplexity 的定时采样，记录引用 URL 与答案准确率。&lt;/li&gt;
+&lt;li&gt;复核第一方页面是否清晰表达实体、产品事实、作者与更新时间，避免只做关键词堆叠。&lt;/li&gt;
+&lt;li&gt;继续跟踪 GEO 监测公司的融资和产品发布；在出现公司公告与独立媒体双重确认前，不把传闻纳入投资判断。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。检索未形成可核验的公司公告、投资机构公告、监管文件或高可信媒体报道，故没有把旧融资、历史产品发布或搜索结果摘要冒充当日事件。可信度判断：对“未发现”结论为中等可信；由于搜索后端结果相关性不足，不能推断市场绝对没有交易。跟踪名单包括 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI，以及 Semrush、BrightEdge、Similarweb、Yext、Conductor、Botify 等可能受 AI 搜索预算迁移影响的公司。&lt;/p&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-12-04 09:00—2026-12-05 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;搜索后端：默认 &lt;code&gt;web_search&lt;/code&gt;；未发现可用的独立 SearXNG/Tavily 接口可直接调用，未使用 terminal、curl 或浏览器搜索。&lt;/li&gt;
+&lt;li&gt;Fallback：未启用补充搜索后端。默认搜索返回结果与 GEO 主题匹配度低、重复度高，部分结果明显偏离主题，因此将后端标记为低质量并停止重复查询。&lt;/li&gt;
+&lt;li&gt;结果与来源：实际搜索调用 8 次；未对页面做 &lt;code&gt;web_extract&lt;/code&gt;，因为没有筛选出足够可靠且直接相关的当日文章。正文仅保留实际返回的官方入口 URL，未将其作为当日产品变化证据。&lt;/li&gt;
+&lt;li&gt;交叉验证限制：没有获得 3—6 个独立高可信域名支撑的当日动态；今日内容因此采用“无重大新增/趋势续报”表述，结论强度低于有公告和媒体交叉验证的日报。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-04</title>
+    <link href="https://daily.localgpt.net/2026-12-04-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-04-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-04-geo-daily/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-04</summary>
+    <content type="html">
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;今日 GEO 无重大新增，附昨日趋势延续。过去 24 小时未检索到可由高可信一手来源确认的 Google AI Overview/AI Mode、ChatGPT 搜索或 GEO 工具链重大产品公告。可核验的最新信号集中在 Perplexity 的产品/API扩展，以及 AI 搜索引用测量研究。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;重点动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-perplexity&quot;&gt;1. Perplexity 正把搜索能力产品化为可编排的代理基础设施&lt;/h3&gt;
+&lt;p&gt;Perplexity 官方更新显示，11 月 24 日已推出 Multiagent、Chrome 扩展及 Orchestrator、Context、Monitor APIs；API 文档在 11 月新增 Decisions API 的 web grounding，可先对问题执行 Fast Search 并把证据写入状态。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;对 GEO 的含义：可见度监测不再只是人工查看答案，企业可以把检索、证据留存和后续分析接入工作流。&lt;/li&gt;
+&lt;li&gt;这是历史续报，不是过去 24 小时新增。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;来源：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.perplexity.ai/changelog&quot;&gt;https://www.perplexity.ai/changelog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://docs.perplexity.ai/docs/resources/changelog&quot;&gt;https://docs.perplexity.ai/docs/resources/changelog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;2&quot;&gt;2. 引用测量继续显示“宽而分散”，单一权威站点并非唯一入口&lt;/h3&gt;
+&lt;p&gt;Machine Relations Index 页面标注数据更新至 2026-12-03：其样本中 Perplexity 每次回答中位引用 9 个来源，最常被引用来源也只出现在 5.48% 的运行中；研究同时记录了 9,277 个不同来源。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;实操上应提高可抓取性、实体信息完整度和多来源可验证性，而不是只押注一个页面或一条外链。&lt;/li&gt;
+&lt;li&gt;该数据来自独立研究项目的 API 观测，反映“被引用了什么”，不等同于解释“为什么被引用”。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;来源：https://machinerelations.ai/research/how-to-get-cited-in-perplexity-ai&lt;/p&gt;
+&lt;h3 id=&quot;3-pr-ai&quot;&gt;3. 传统 PR 分发不能直接等同于 AI 搜索可见度&lt;/h3&gt;
+&lt;p&gt;同一研究称，在其观察窗口中 PR Newswire 仅出现在 4,306 次 Perplexity 运行中的 1 次，Business Wire 与 GlobeNewswire 也未进入前 100 来源。样本和方法有边界，但足以提醒 GEO 团队：发布新闻稿不等于获得答案引用。&lt;/p&gt;
+&lt;p&gt;来源：https://machinerelations.ai/research/how-to-get-cited-in-perplexity-ai&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。针对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI 等 GEO/AI Search 可见度公司，本轮检索未找到可核验的融资、并购、IPO、招股书或估值更新。当前较明确的商业化趋势是：平台方把实时搜索、引用证据和监测 API 组合成基础设施，可能压缩单点“排名报告”工具的差异化空间。该判断属于趋势观察，非投资建议。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;跟踪 Perplexity Decisions API web grounding 的正式文档和定价，评估其是否适合自动化 GEO 证据链。&lt;/li&gt;
+&lt;li&gt;用固定问题集分别测试 Perplexity、ChatGPT、Google AI Mode 的引用域名分布，避免把单个平台结果当成全市场结论。&lt;/li&gt;
+&lt;li&gt;关注 GEO 工具是否从“可见度分数”升级到可复现的原始回答、引用证据和变更告警。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-12-03 至 2026-12-04 当前时间，按过去 24 小时优先；历史续报明确标注。&lt;/li&gt;
+&lt;li&gt;搜索后端：优先调用本地 SearXNG；其发生连接超时，随后由默认补充搜索后端返回结果。未使用 terminal/curl/browser 进行搜索。&lt;/li&gt;
+&lt;li&gt;失败与限制：SearXNG 超时；部分查询返回明显无关或过旧结果；Google/OpenAI 首页未提供过去 24 小时相关公告，因此未将其作为新增事实引用。&lt;/li&gt;
+&lt;li&gt;来源数量：详细版实际引用 3 个 URL，来自 Perplexity 官方产品/文档和 Machine Relations Research；另提取核验 OpenAI/Google 首页但未用于支持当日动态。&lt;/li&gt;
+&lt;li&gt;交叉验证：Perplexity 产品/API信号由两个官方页面交叉确认；引用测量结论主要依赖单一独立研究来源，方法和样本限制已在正文说明。未发现足够多的独立来源支持当日重大新闻结论。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-03</title>
+    <link href="https://daily.localgpt.net/2026-12-03-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-03-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-03-geo-daily/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-03</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;覆盖窗口：Asia/Singapore 2026-12-02 09:00 至 2026-12-03 09:00。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日结论&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未检索到可由高可信一手来源确认的 GEO、AI 搜索产品或引用机制重大新增。今日应视为“无重大新增，附趋势续报”，而不是把较早的融资与行业报告冒充当日新闻。搜索结果中出现的相关材料主要发表于 2026 年 9—11 月，以下仅作历史趋势背景。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态与趋势续报&lt;/h2&gt;
+&lt;h3 id=&quot;1-geo&quot;&gt;1. GEO 赛道资本继续高度集中于头部公司（历史续报）&lt;/h3&gt;
+&lt;p&gt;Dealroom 9 月 18 日的行业图谱称，2024 年后成立、以 AI 答案可见度为核心的 7 家初创公司合计披露融资约 4.72 亿美元；其中 Profound 在 2026 年 9 月完成 1.8 亿美元 Series D，估值 18 亿美元。该数字不是过去 24 小时新增融资，且 Dealroom 明确说明其样本是编辑筛选，并非全市场总额。
+来源：https://dealroom.co/charts/generative-engine-optimization-startups?preview=1&lt;/p&gt;
+&lt;h3 id=&quot;2&quot;&gt;2. 行业竞争从“玩家涌入”转向客户规模与测量能力竞争（历史续报）&lt;/h3&gt;
+&lt;p&gt;Pathfounders 11 月 2 日报道，Peec AI 创始人称公司 ARR 在六个月内翻倍至 2,000 万美元，并将市场描述为经历激烈淘汰；报道同时提到 Profound、Peec 与 Scrunch 的竞争及 Scrunch 被 Sitecore 收购。相关营收、竞争者数量和收购信息主要来自公司/采访转述，不能视为独立交叉验证后的当日事实。
+来源：https://pathfounders.com/p/we-had-131-rivals-peec-ai-founder-says-geo-gold-rush-has-become-a-bloodbath-as-its-revenue-hits-20m&lt;/p&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 监测产品的核心价值仍是重复测量，而非单次截图（历史续报）&lt;/h3&gt;
+&lt;p&gt;State of AI Visibility 11 月 20 日汇总称，核心 AI visibility/GEO 软件已披露至少 5.2835 亿美元加 1,420 万欧元融资；其方法说明强调不同提示词、运行次数和时间会造成可见度波动，因此应采用重复测量。该报告为行业研究资料，金额口径不等于官方市场规模。
+来源：https://stateofaivisibility.com/ai-visibility-funding-2026&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。未发现可确认的 GEO 专业公司 IPO、并购或新估值公告。可跟踪的历史信号是：Profound 的大额融资与 18 亿美元估值、Sitecore 收购 Scrunch，显示企业软件买方和大型 VC 正在押注“AI 答案可见度”成为营销基础设施；但赛道融资明显集中，不能据此推断所有 GEO 工具都具备同等商业化能力。Peec AI 关于 2,000 万美元 ARR 的报道来自单篇采访转述，可信度中等，需等待公司财报或独立媒体交叉验证。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;关注 Google AI Overviews/AI Mode、ChatGPT Search 和 Perplexity 是否发布新的引用、购物或商业资料接口；目前本窗口未找到可核验的新公告。&lt;/li&gt;
+&lt;li&gt;继续跟踪 Profound、Peec AI、Bluefish、AthenaHQ 与 Otterly.AI 的客户留存、可见度测量方法和新增融资，而不是只看提示词排名。&lt;/li&gt;
+&lt;li&gt;若今日发布新的融资或并购公告，优先核对公司公告、投资方公告及高可信媒体三类来源，避免沿用行业图谱的历史数字。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-12-02 09:00—2026-12-03 09:00。&lt;/li&gt;
+&lt;li&gt;搜索后端：优先尝试本地 SearXNG；其连接超时后，web_search 自动 fallback 至可用的无密钥补充搜索结果。未使用 terminal/curl/browser 进行搜索。&lt;/li&gt;
+&lt;li&gt;实际检索：英文查询为主，围绕 AI search visibility、GEO/AEO、ChatGPT、Perplexity、Google AI Mode 及融资/上市，并追加日期限定查询。&lt;/li&gt;
+&lt;li&gt;失败与限制：SearXNG 超时；补充搜索多次返回首页、旧资料或噪声结果，未形成过去 24 小时的新事件证据。未重复同一查询以避免搜索循环。&lt;/li&gt;
+&lt;li&gt;来源数量：3 个被实际用于正文的不同域名 URL；均来自搜索结果，未对页面进行额外抓取。由于没有当日新增，来源主要用于趋势续报。&lt;/li&gt;
+&lt;li&gt;交叉验证：融资总量与估值由 Dealroom、行业研究页和媒体报道分别呈现，但不是同一当日事件的三方独立确认；Peec AI 营收/竞争表述交叉验证不足。今日没有足够证据支持更强结论。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-02</title>
+    <link href="https://daily.localgpt.net/2026-12-02-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-02-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-02-geo-daily/</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-02</summary>
+    <content type="html">
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;今日 GEO 无重大新增，附昨日趋势延续。过去 24 小时内，现有检索后端返回的结果以首页、旧资料或明显无关噪声为主，未能核验新的 AI 搜索产品变化、引用机制更新或高可信行业事件。因此以下结论保持审慎，不将搜索摘要当作新闻事实。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-ai&quot;&gt;1. 暂无可确认的 AI 搜索产品更新&lt;/h3&gt;
+&lt;p&gt;未检索到可在过去 24 小时内核验的 Google AI Overview/AI Mode、ChatGPT Search、Perplexity、Claude、Gemini 或 Copilot 官方更新。OpenAI 官方首页可作为后续跟踪入口，但本次结果摘要显示的最新条目并不落在过去 24 小时内，不能作为今日新增。来源：https://openai.com/&lt;/p&gt;
+&lt;h3 id=&quot;2-geo&quot;&gt;2. GEO 方法论与测量框架暂无新的一手证据&lt;/h3&gt;
+&lt;p&gt;本次搜索未获得过去 24 小时内发布、且来自官方产品方或可信研究机构的 GEO/AI visibility 测量框架、引用率指标或案例研究。今日不建议依据低质量聚合页调整策略。&lt;/p&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 资本市场/创业公司信号：暂无高可信新增&lt;/h3&gt;
+&lt;p&gt;未发现过去 24 小时内可核验的 GEO、AI Search、LLM visibility 或 AI SEO 公司融资、并购、IPO/上市、估值变化。Profound 官方站点显示其定位为面向 agentic era 的 AI marketing platform，但该页面不是融资或上市公告，不能据此推断资本事件。来源：https://www.tryprofound.com/&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;继续核查 Google、OpenAI、Perplexity 的官方更新页，重点关注答案引用展示、品牌可见度和代理式搜索入口变化。&lt;/li&gt;
+&lt;li&gt;跟踪 Profound、Peec AI、Scrunch AI、Otterly.AI 等公司的官方博客与融资数据库，等待可交叉验证的商业化或融资信号。&lt;/li&gt;
+&lt;li&gt;在缺乏一手证据时，暂不把搜索摘要、工具导航站或重复转载作为 GEO 监测指标来源。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。未确认融资、并购、IPO/上市、招股书或估值变化。Profound 官方产品页仅能确认其产品定位，不能证明资本事件；可信度：产品定位高，资本事件证据不足。来源：https://www.tryprofound.com/&lt;/p&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-12-01 09:00 至 2026-12-02 09:00（过去 24 小时）。&lt;/li&gt;
+&lt;li&gt;搜索后端：web_search；未获得可用的本地 SearXNG 结果接口。未使用其他补充搜索后端。&lt;/li&gt;
+&lt;li&gt;失败与限制：结果出现明显无关噪声、旧页面、重复首页和中文泛搜内容；多次定向查询仍未形成可核验的当日新闻，因此停止检索，避免搜索循环。&lt;/li&gt;
+&lt;li&gt;来源数量：详细版实际引用 2 个可访问 URL；其中 1 个为 OpenAI 官方入口，1 个为 Profound 官方产品页。没有把无法核验的搜索结果作为事实来源。&lt;/li&gt;
+&lt;li&gt;交叉验证：不足。今日报告以“未发现高可信新增”为主，不对缺乏一手来源的事件作强结论。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-12-01</title>
+    <link href="https://daily.localgpt.net/2026-12-01-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-12-01-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-12-01-geo-daily/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-12-01</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;检索窗口：Asia/Singapore 2026-11-30 09:00 至 2026-12-01 09:00（过去 24 小时）。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现可由高可信一手来源确认的 Google、OpenAI、Perplexity 或 Claude 重大 GEO 产品变更。可确认的最新信号集中在两个方向：AI 搜索流量仍明显低于自然搜索但在研究型 B2B 场景更有价值；GEO 工具开始把“监测—分析—执行”嵌入 ChatGPT 与 MCP 工作流。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;重点动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-otterlyai-geo-chatgpt&quot;&gt;1. OtterlyAI 将 GEO 数据直接接入 ChatGPT&lt;/h3&gt;
+&lt;p&gt;OtterlyAI 已发布官方 ChatGPT 插件，允许团队用自然语言查询品牌提及、引用 URL、竞品缺口及 AI 爬虫流量；公告称其覆盖 ChatGPT、Google AI Overviews/AI Mode、Gemini、Perplexity、Copilot 与 Claude。公司还宣布 2026-12-01 起加入 Bing AI Mode 与 Grok，后续扩展 DeepSeek、Meta Muse、Naver AI 等。来源：&lt;a href=&quot;https://www.globenewswire.com/news-release/2026/11/25/3410145/0/en/otterlyai-launches-official-chatgpt-plugin-for-geo-adds-tracking-for-bing-ai-mode-deepseek-meta-muse-naver-ai-and-grok.html&quot;&gt;https://www.globenewswire.com/news-release/2026/11/25/3410145/0/en/otterlyai-launches-official-chatgpt-plugin-for-geo-adds-tracking-for-bing-ai-mode-deepseek-meta-muse-naver-ai-and-grok.html&lt;/a&gt;（公司新闻稿经 GlobeNewswire 发布；产品信息属单一来源）。&lt;/p&gt;
+&lt;h3 id=&quot;2-ai-seo-b2b&quot;&gt;2. AI 搜索流量尚未取代 SEO，但 B2B 研究场景领先&lt;/h3&gt;
+&lt;p&gt;Search Engine Land 对 1,000 个美国站点的第三方估算显示，中位站点每 100 次自然搜索访问约获得 2.27 次 AI 搜索访问；B2B SaaS 中位比例为 7.3%，明显高于娱乐和餐饮。结论是 GEO 预算应优先投向复杂比较、采购研究和可执行工具页，而不是笼统追求“AI 曝光”。数据为模型估算，适合横向基准，不宜当作精确归因。来源：&lt;a href=&quot;https://searchengineland.com/ai-search-traffic-by-industry-502977&quot;&gt;https://searchengineland.com/ai-search-traffic-by-industry-502977&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 衡量重点从排名转向引用与可验证实体&lt;/h3&gt;
+&lt;p&gt;近期方法论讨论继续强调：GEO 不能只看关键词排名，应同时记录品牌被提及率、引用率、引用域名/URL、竞品缺口、AI 来源流量和转化；模拟 AI Overview 的分数不是 Google 官方指标。来源：&lt;a href=&quot;https://news.y0.exchange/article/measuring-ai-search-visibility-for-aeo-and-geo-what-citation-metrics-from-chatgp&quot;&gt;https://news.y0.exchange/article/measuring-ai-search-visibility-for-aeo-and-geo-what-citation-metrics-from-chatgp&lt;/a&gt;；背景参考：&lt;a href=&quot;https://openai.com/index/introducing-chatgpt-search/&quot;&gt;https://openai.com/index/introducing-chatgpt-search/&lt;/a&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。历史趋势续报：New Market Pitch 汇总称 Profound 在 2026 年 9 月完成 1.8 亿美元 Series D，累计约 3.35 亿美元；其余多数 GEO 初创公司累计融资低于 1 亿美元。该页面是市场数据库/研究机构汇总，未在本窗口内找到公司或投资方一手公告，可信度为中等，不能视为今日新增交易。另有 Sitecore 收购 Scrunch AI、Bloomreach 收购 AthenaHQ 的行业整合线索，但不属于过去 24 小时新交易。来源：&lt;a href=&quot;https://newmarketpitch.com/blogs/news/generative-engine-optimization-top-startups-fundraising&quot;&gt;https://newmarketpitch.com/blogs/news/generative-engine-optimization-top-startups-fundraising&lt;/a&gt;；&lt;a href=&quot;https://dealroom.co/resources/generative-engine-optimization-startups/&quot;&gt;https://dealroom.co/resources/generative-engine-optimization-startups/&lt;/a&gt;。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;观察 OtterlyAI 的 Bing AI Mode/Grok 数据是否在实际账户中可用，并评估 MCP 是否会成为 GEO 工具的默认交互层。&lt;/li&gt;
+&lt;li&gt;对 B2B SaaS 建立“每 100 次自然访问对应 AI 访问”的行业基准，同时单独追踪引用带来的注册与商机。&lt;/li&gt;
+&lt;li&gt;持续核验 Profound、Bluefish、Peec AI 等公司的融资与并购信号，优先等待公司、投资方或监管文件确认。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-11-30 09:00—2026-12-01 09:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;后端：优先 web_search；本地 SearXNG 多次超时，自动 fallback 至 Firecrawl/Exa 结果；随后使用 web_extract 核验 GlobeNewswire、Search Engine Land、OpenAI、New Market Pitch 与 Dealroom 页面。&lt;/li&gt;
+&lt;li&gt;失败与限制：SearXNG 连接超时；部分结果为旧资料、营销稿或搜索摘要，已排除未能核验的即时新闻。没有可靠来源支持过去 24 小时内的融资/上市新增。&lt;/li&gt;
+&lt;li&gt;来源数量：详细版实际引用 7 个 URL，其中 5 个页面成功提取，另 2 个为搜索/提取可访问的研究页面。&lt;/li&gt;
+&lt;li&gt;交叉验证：OtterlyAI 产品变更主要依赖单一公司新闻稿；流量数据依赖 Search Engine Land 单一研究；融资趋势由 New Market Pitch 与 Dealroom交叉作背景参考，但未确认当日新交易。结论已按此降低强度。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-30</title>
+    <link href="https://daily.localgpt.net/2026-11-30-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-30-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-30-geo-daily/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-30</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;覆盖窗口：Asia/Singapore 2026-11-29 09:00 至 2026-11-30 09:00。今日检索未确认到足够多的过去24小时新发布，以下以已核验的官方产品页面和“无重大新增”结论为主。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;今日 GEO 无重大新增，附趋势延续。检索结果显示，Google 仍将 AI Overviews 定位为“带链接的主题快照”，并继续把 AI Mode 作为可追问的搜索体验；这意味着 GEO 的核心交付仍不是单纯争取传统排名，而是提高品牌被答案选中、被引用以及能被用户继续点击验证的概率。OpenAI 官网当前强调 ChatGPT 的搜索、研究和实时信息使用场景，但本窗口内未检索到可核验的引用机制重大变更。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Google AI Overviews 的可见度目标仍应同时覆盖答案与链接。&lt;/strong&gt; 官方页面明确描述 AI Overviews 会提供关键信息摘要并附网页链接，且已覆盖 120 多个国家和地区、11 种语言。对 GEO 的直接启示是：内容要能被模型压缩成清晰实体、结论和证据，也要保留可供用户深入访问的权威页面结构。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://search.google/ways-to-search/ai-overviews/&quot;&gt;Google AI Overviews&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&quot;2&quot;&gt;
+&lt;li&gt;&lt;strong&gt;AI Mode 延续“多轮追问”方向，测量框架需要从一次曝光扩展到会话链路。&lt;/strong&gt; Google 官方页面将 AI Mode描述为可对更多问题生成 AI 响应并进行 follow-up 的实验性搜索体验。品牌监测不应只记录一次是否出现，还应记录追问后是否仍被引用、竞品是否替代以及引用页面是否稳定。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://search.google/ways-to-search/ai-overviews/&quot;&gt;Google AI Overviews / AI Mode&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&quot;3&quot;&gt;
+&lt;li&gt;&lt;strong&gt;ChatGPT 仍是 GEO 的重要答案入口，但本窗口未确认新引用规则。&lt;/strong&gt; OpenAI 官方首页继续把“全球新闻”“今天的股市”等实时问题列为 ChatGPT 使用场景，并展示 Research、产品和开发者入口；这支持企业把事实更新、来源可追溯性和页面时效性作为 AI 搜索基础设施，而不是等待单一平台规则公告。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&quot;4&quot;&gt;
+&lt;li&gt;&lt;strong&gt;资本市场/创业公司信号：未发现高可信新增。&lt;/strong&gt; 在过去24小时检索范围内，未找到 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI、Writesonic、Semrush、BrightEdge 等相关公司的可核验融资、并购、IPO/上市或估值新消息。该结论受搜索后端质量限制，不能视为公司没有发生未被索引的交易。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;观察基线：&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI 官方首页&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;建立 Google AI Overviews 与 AI Mode 的分开监测：答案出现率、引用率、引用域名和追问后留存率分别记录。&lt;/li&gt;
+&lt;li&gt;继续跟踪 GEO 监测公司的融资与商业化信号，尤其是能把“品牌被提及”连接到线索、转化和收入归因的产品。&lt;/li&gt;
+&lt;li&gt;对核心页面补充清晰实体定义、可验证数据、发布日期与第一手来源链接，降低答案引擎摘要时的歧义。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。未检索到上述重点公司及相关赛道公司的官方融资公告、投资机构公告、监管文件或高可信媒体独立报道，因此不把旧融资、历史估值或产品更新写成今日资本事件。可跟踪的趋势是：GEO 工具链的竞争重点正从“生成内容”转向跨引擎可见度测量、引用归因和商业结果闭环；当前只是趋势判断，不构成当天融资事实。&lt;/p&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;窗口&lt;/strong&gt;：Asia/Singapore 2026-11-29 09:00—2026-11-30 09:00。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;搜索后端&lt;/strong&gt;：先调用默认 web_search；SearXNG 本地后端发生连接超时，结果由备用免费搜索层返回，随后仍出现结果过旧、主题偏离和重复噪声，因此停止重复搜索。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;提取后端&lt;/strong&gt;：web_extract，成功核验 2 个官方 URL：Google AI Overviews、OpenAI 首页。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;来源数量&lt;/strong&gt;：2 个成功提取的官方页面；搜索结果另有若干未被采用的页面。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;交叉验证限制&lt;/strong&gt;：本窗口未获得多个独立媒体或公司公告对新事件的交叉验证；因此没有宣称新的产品、融资、并购或上市事实。部分官方页面为持续更新的产品总览，不等同于过去24小时新闻稿。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-29</title>
+    <link href="https://daily.localgpt.net/2026-11-29-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-29-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-29-geo-daily/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-29</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;口径：Asia/Singapore 2026-11-28 09:00 至 2026-11-29 09:00。今日没有检索到可由高可信来源确认的重大新发布；以下为窗口内可核验的最新信号与趋势续报。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Google AI Mode继续向“个性化上下文+可解释来源”演进。&lt;/strong&gt; Google宣布AI Mode可选择连接Wallet，并将陆续支持Drive与Gemini应用；AI Overviews和AI Mode也会利用近期搜索上下文。对GEO而言，品牌可见度不只取决于页面排名，还取决于用户任务上下文与可被引用的权威内容。来源：&lt;a href=&quot;https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps&quot;&gt;Google Search&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;AI答案的引用与可验证性仍是核心优化对象。&lt;/strong&gt; Perplexity的内部搜索指南强调索引范围、权限、排序和失败修复，并明确说明基于组织文件的答案提供可打开的来源引用。企业内容治理应同时覆盖公开网页与私有知识库。来源：&lt;a href=&quot;https://www.perplexity.ai/hub/blog/internal-search&quot;&gt;Perplexity&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;ChatGPT正把“被发现”推进到“可行动”。&lt;/strong&gt; OpenAI近期发布的Business Hub允许符合条件的美国企业认领业务、更新业务信息、连接产品Feed并查看提及和网站点击；这使品牌资料准确性与产品数据可供机器读取变得更重要。来源：&lt;a href=&quot;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&quot;&gt;OpenAI ChatGPT release notes&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;资本市场/创业公司信号：赛道资本仍高度集中，暂无过去24小时高可信新增融资或上市。&lt;/strong&gt; 历史续报显示，Profound在2026年9月完成1.8亿美元Series D、估值18亿美元；TechCrunch称其企业客户已超过1,000家。该事件不属于今日新增，但说明GEO预算正向可量化的AI搜索可见度平台集中。来源：&lt;a href=&quot;https://techcrunch.com/2026/09/15/aeo-startup-profound-hits-unicorn-valuation-raises-180m-series-d-7-months-after-last-round&quot;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检查品牌在Google AI Mode中的官方页面、产品页和第三方佐证是否被同时引用，并记录个性化上下文变化带来的答案差异。&lt;/li&gt;
+&lt;li&gt;为ChatGPT Business Hub及其他AI平台准备一致的业务实体、产品Feed和可验证事实。&lt;/li&gt;
+&lt;li&gt;继续观察Profound、Peec AI及被大型营销软件收购后的GEO能力整合；当前更值得关注商业化与并购，而非短期新增玩家数量。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去24小时未发现高可信新增融资/上市动态。检索到的可核验趋势续报：Profound于2026年9月宣布1.8亿美元Series D，估值18亿美元，TechCrunch报道由Sequoia与Kleiner Perkins领投；该来源为高可信行业媒体，但事件已超出本日报窗口。Dealroom的行业地图（2026-09-18）称，2024年后成立的七家GEO初创公司合计融资4.72亿美元，并记录Sitecore收购Scrunch、HubSpot收购XFunnel；属于历史市场结构资料，非今日新闻。来源：&lt;a href=&quot;https://dealroom.co/charts/generative-engine-optimization-startups?embed=1&amp;amp;preview=1&amp;amp;theme=light&quot;&gt;Dealroom&lt;/a&gt; 。因此今日结论为：未发现高可信新增融资/上市，赛道仍呈头部集中与传统营销软件并购整合趋势。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;检索窗口：&lt;/strong&gt; Asia/Singapore 2026-11-28 09:00—2026-11-29 09:00。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;搜索后端：&lt;/strong&gt; 首选SearXNG（&lt;a href=&quot;http://searxng.local/）多次连接超时；随后自动使用可用的补充搜索后端完成检索，未重复陷入相同查询。&quot;&gt;http://searxng.local/）多次连接超时；随后自动使用可用的补充搜索后端完成检索，未重复陷入相同查询。&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;提取：&lt;/strong&gt; 成功提取Google、OpenAI、Perplexity及TechCrunch等4个URL；另使用搜索结果核对Dealroom行业地图。有效来源至少5个URL，覆盖Google、OpenAI、Perplexity、TechCrunch、Dealroom等多个域名。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;失败与限制：&lt;/strong&gt; SearXNG超时；搜索结果中部分页面日期早于24小时窗口，已明确标为趋势续报，未冒充当日动态。未发现可交叉验证的过去24小时融资、上市或并购公告，因此资本市场结论强度降低。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;交叉验证：&lt;/strong&gt; 产品变化优先采用官方来源；Profound融资使用TechCrunch，并以Dealroom作行业背景交叉参照。今日实时新增不足，不能据此断言全行业绝对没有事件。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-28</title>
+    <link href="https://daily.localgpt.net/2026-11-28-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-28-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-28-geo-daily/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-28</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;检索窗口：Asia/Singapore 2026-11-27 09:00 至 2026-11-28 09:00。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未检索到足够高可信、明确发生在窗口内的重大 GEO 产品、融资或上市新闻。今日重点是近期已核验的官方产品与方法论变化，作为趋势续报，不冒充当日动态。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-google-ai&quot;&gt;1. Google 将 AI 搜索引用明确为“检索—扇出—交叉验证—展示”链路&lt;/h3&gt;
+&lt;p&gt;Google Search Central 的官方说明称，AI Overviews 与 AI Mode 先从 Search index 获取结果，必要时进行 query fan-out，再用 grounding 与 corroboration 支撑回答，并通过内联链接、来源卡片等形式展示来源。对 GEO 的直接含义是：单纯追求被模型提及不够，页面需要可索引、内容可靠、信息最新，并能支持具体断言。&lt;/p&gt;
+&lt;p&gt;来源：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality&quot;&gt;https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;2-google-grounding-search&quot;&gt;2. Google 分开管理训练、Grounding 与 Search 生成式体验控制&lt;/h3&gt;
+&lt;p&gt;Google 的新文档区分了 Search generative AI control、Google-Extended、robots 元标签和 noindex 等控制项。Search Console 的生成式 AI 控制可影响 AI Overviews/AI Mode 中的 grounding 与链接展示，但不影响模型训练，也不是普通排名信号。对品牌团队而言，GEO 已进入“可见性收益与内容使用边界并存”的治理阶段。&lt;/p&gt;
+&lt;p&gt;来源：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://developers.google.com/search/docs/fundamentals/gen-ai-controls&quot;&gt;https://developers.google.com/search/docs/fundamentals/gen-ai-controls&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;3-perplexity-time-machineai&quot;&gt;3. Perplexity 推出 Time Machine，AI 搜索测量开始支持可复现时间切片&lt;/h3&gt;
+&lt;p&gt;Perplexity 于 11 月 25 日宣布 Search API 与 Context API 的 &lt;code&gt;snapshot_as_of&lt;/code&gt;。开发者可以限定检索只能看到某个时间点以前保存的网页，用于回放、基准测试、预测和 agent 调试。对 GEO 测量的价值在于，品牌可固定网页状态与日期，减少“页面后来更新或新闻结果泄露答案”对实验的干扰。&lt;/p&gt;
+&lt;p&gt;来源：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine&quot;&gt;https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;4-chatgpt-search&quot;&gt;4. ChatGPT Search 的公开说明继续强调可抓取性与引用核验&lt;/h3&gt;
+&lt;p&gt;OpenAI 说明 ChatGPT Search 会改写查询、调用搜索合作方，并可能进行后续检索；排名考虑相关性与可靠性，但不保证特定位置。希望进入 ChatGPT Search 的网站，应允许 OAI-SearchBot，并确认 CDN/主机允许其 IP 访问。OpenAI 同时提醒，搜索结果和引用可能不完整或错误，必须回到原文核验。&lt;/p&gt;
+&lt;p&gt;来源：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://help.openai.com/articles/9237897-chatgpt-search&quot;&gt;https://help.openai.com/articles/9237897-chatgpt-search&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。近期趋势续报显示，资本明显集中于 AI visibility 头部平台：Dealroom 9 月分析称，Profound 在 2026 年 9 月完成 1.8 亿美元 Series D、估值 18 亿美元；Sitecore 于 2026 年 6 月收购 Scrunch，交易价格未由 Sitecore 官方披露，约 2.25 亿美元为媒体报道数字。该市场更像“监测工具向企业级 AI 营销平台集中”，但上述均为历史续报，不能计入本日新增。&lt;/p&gt;
+&lt;p&gt;来源与可信度：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://dealroom.co/charts/generative-engine-optimization-startups?embed=1&amp;amp;preview=1&amp;amp;theme=light&quot;&gt;https://dealroom.co/charts/generative-engine-optimization-startups?embed=1&amp;amp;preview=1&amp;amp;theme=light&lt;/a&gt; （行业数据库/分析，历史资料）&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://pathfounders.com/p/we-had-131-rivals-peec-ai-founder-says-geo-gold-rush-has-become-a-bloodbath-as-its-revenue-hits-20m&quot;&gt;https://pathfounders.com/p/we-had-131-rivals-peec-ai-founder-says-geo-gold-rush-has-become-a-bloodbath-as-its-revenue-hits-20m&lt;/a&gt; （访谈与公司口径，二手报道，需谨慎）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;用固定日期快照建立 GEO 回归测试：记录提示词、回答、引用 URL、页面版本和品牌可见度。&lt;/li&gt;
+&lt;li&gt;检查 Search Console 的生成式 AI 报告与 Google 的 Search generative AI control，明确“希望被引用”与“限制 AI 使用”的边界。&lt;/li&gt;
+&lt;li&gt;关注 GEO 工具商业化从 citation monitoring 转向可执行优化、企业工作流和跨引擎测量；融资与并购暂未出现今日新增信号。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-11-27 09:00—2026-11-28 09:00。&lt;/li&gt;
+&lt;li&gt;搜索后端：首选本地 SearXNG；本次多次连接超时，随后由可用的补充 web 搜索后端提供结果，属于 fallback。&lt;/li&gt;
+&lt;li&gt;提取后端：对 5 个 URL 成功提取 4 个有效页面；Google 更新页内容过长但可访问，未将其作为当日新闻主证据。&lt;/li&gt;
+&lt;li&gt;主要失败类型：SearXNG 超时；未重复尝试相同查询或 URL。&lt;/li&gt;
+&lt;li&gt;来源数量：正文使用 4 个主要 URL；融资观察补充 2 个历史来源。主要来源涵盖 Google、OpenAI、Perplexity 及行业数据库/媒体，未发现窗口内足够可靠的融资或上市新增。&lt;/li&gt;
+&lt;li&gt;交叉验证限制：过去 24 小时的实时结果有限；官方来源支持平台机制，资本市场部分依赖历史行业数据库与二手报道，因此已明确标注趋势续报和可信度限制。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-27</title>
+    <link href="https://daily.localgpt.net/2026-11-27-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-27-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-27-geo-daily/</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-27</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;检索窗口：Asia/Singapore 2026-11-26 00:00 至 2026-11-27 00:00（过去 24 小时）。本期未发现足够高可信、明确发生于窗口内的重大 GEO 产品、融资或上市新闻；以下为可核验的近期趋势续报，不将历史动态冒充当日新闻。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日要闻&lt;/h2&gt;
+&lt;h3 id=&quot;1-google-ai&quot;&gt;1. Google 正在把 AI 搜索的“可引用性”做成更显眼的产品界面&lt;/h3&gt;
+&lt;p&gt;Google 近期公告显示，AI Mode 与 AI Overviews 增加更靠前的内嵌链接、官方页面专区、新闻轮播和创作者/出版商 Search profile；11 月文档更新还新增了生成式 AI 控制与归因/事实性说明页面。对 GEO 的直接含义是：内容不仅要被模型检索，还要具备清晰、可归因、可点击的页面结构。
+来源：&lt;a href=&quot;https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/&quot;&gt;Google Search AI 更新&lt;/a&gt;、&lt;a href=&quot;https://developers.google.com/search/updates&quot;&gt;Search Central 更新&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;2-chatgpt&quot;&gt;2. ChatGPT 的商业入口继续向“品牌可管理、可衡量”演进&lt;/h3&gt;
+&lt;p&gt;OpenAI 帮助中心近期记录了 Business Hub：美国符合条件的企业可认领 ChatGPT 中的业务信息、发布更新、连接产品 feed，并查看提及与网站点击；部分企业还可创建经审核的业务 agent。这使 GEO 从内容曝光延伸到实体信息、产品数据和转化闭环，但目前公开资料的地域与资格限制较明显。
+来源：&lt;a href=&quot;https://help.openai.com/en/articles/6825453-chatgpt-release-notes&quot;&gt;ChatGPT release notes&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;3-perplexity&quot;&gt;3. Perplexity 的公开产品定位仍是“实时检索 + 每条答案可核验来源”&lt;/h3&gt;
+&lt;p&gt;Perplexity 产品页强调 live web index、答案逐条引用、Deep Research 的多源检索与 Premium Sources。虽然本窗口未检出新的引用算法公告，但这说明 GEO 评估仍应同时追踪被提及率、引用页面质量、来源新鲜度和答案中的实际点击路径，而不是只看传统排名。
+来源：&lt;a href=&quot;https://www.perplexity.ai/en-GB/hub/products/search&quot;&gt;Perplexity Search&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。Dealroom 的 2026 年行业图谱（趋势续报，非本窗口新闻）显示，GEO/生成式引擎优化赛道已有较集中资本与退出案例，但该页面当前可提取的正文信息有限，不能据此确认单笔交易的最新状态。建议继续跟踪 Profound、Peec AI、AthenaHQ，以及 Sitecore 收购 Scrunch 后的整合与商业化披露。可信度：行业数据库/搜索摘要为中等；缺少本窗口内公司公告或监管文件交叉验证。
+来源：&lt;a href=&quot;https://dealroom.co/resources/generative-engine-optimization-startups/&quot;&gt;Dealroom GEO startups&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;观察 Google 新增归因与生成式 AI 控制文档是否转化为可操作的 robots、nosnippet 与内容授权指标。&lt;/li&gt;
+&lt;li&gt;跟踪 ChatGPT Business Hub 的开放范围、提及/点击分析字段及产品 feed 要求。&lt;/li&gt;
+&lt;li&gt;对 Profound、Peec AI、AthenaHQ、Scrunch/Sitecore 做融资、并购和客户商业化公告的独立核验。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：2026-11-26 00:00—2026-11-27 00:00，Asia/Singapore。&lt;/li&gt;
+&lt;li&gt;搜索后端：默认 web_search；本地 SearXNG 多次超时，已切换到备用云端检索结果；未重复尝试相同查询。&lt;/li&gt;
+&lt;li&gt;提取后端：web_extract；成功核验 5 个 URL，另有 1 个 OpenAI 新闻页返回 500，未作为有效事实依据。&lt;/li&gt;
+&lt;li&gt;主要失败类型：SearXNG 连接超时；部分搜索结果为历史续报或第三方摘要，已降低结论强度。&lt;/li&gt;
+&lt;li&gt;来源与交叉验证：本期使用 4 个主要可访问来源，覆盖 Google、OpenAI、Perplexity、Dealroom；产品趋势有官方来源，融资/上市观察缺少过去 24 小时内公司公告或监管文件，交叉验证不足。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-26</title>
+    <link href="https://daily.localgpt.net/2026-11-26-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-26-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-26-geo-daily/</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-26</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;口径：Asia/Singapore，过去 24 小时为 2026-11-25 至 2026-11-26。检索结果未显示足够可信、明确发生在该窗口内的重大 GEO 产品或政策发布；以下以“今日无重大新增、趋势续报”为主，历史材料均明确标注。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;今日 GEO 无重大新增，附趋势延续。Google 官方持续把 Search 从传统结果页推向 AI Search 与代理式体验，意味着品牌优化目标继续从关键词排名扩展到可被模型理解、引用和执行。行业监测工具的核心竞争仍是跨 ChatGPT、Gemini、Perplexity 与 Google AI 体验的可见度、引用和推荐数据，而不是单一平台排名。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-google-ai-search-geo&quot;&gt;1. Google AI Search 仍是 GEO 的最大平台变量&lt;/h3&gt;
+&lt;p&gt;Google 官方将 AI 能力与 Search 深度结合，并强调通过提问直接使用代理能力。对 GEO 的直接影响是：品牌需要准备结构清晰、可验证、适合被模型拆解的实体与事实内容，同时跟踪答案中的来源呈现，而不能只看传统 SERP 排名。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://blog.google/products-and-platforms/products/search/search-io-2026/&quot;&gt;Google：A new era for AI Search&lt;/a&gt;（官方，一手；页面为历史续报，非过去 24 小时新增）。&lt;/p&gt;
+&lt;h3 id=&quot;2-ai&quot;&gt;2. AI 可见度测量正在从工具功能变成独立预算类别&lt;/h3&gt;
+&lt;p&gt;Dealroom 的 2026 行业盘点称，成立于 2024 年后的 7 家 GEO/AI 搜索可见度初创公司合计记录融资约 4.72 亿美元；Profound 的 2026 年 9 月 Series D 为 1.8 亿美元、估值 18 亿美元。数据说明资本集中在少数头部公司，但“答案可见度”已获得独立软件品类地位。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://dealroom.co/charts/generative-engine-optimization-startups?preview=1&amp;amp;theme=light&quot;&gt;Dealroom：GEO startups funding and exits&lt;/a&gt;（行业数据库/分析，历史续报）。&lt;/p&gt;
+&lt;h3 id=&quot;3-geo&quot;&gt;3. GEO 产品价值正从监测向行动代理迁移&lt;/h3&gt;
+&lt;p&gt;Obsero 的公司公告称，其 2026 年 10 月完成 120 万美元种子轮，由 SFC Capital 领投，并计划扩充工程团队、开发专门 AI agents。该说法为公司自报，尚缺独立媒体交叉验证；但产品方向清晰：从“品牌是否被引用”延伸到“下一步如何提升推荐概率”。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://obsero.ai/insight/we-raised-1-2m-to-help-brands-get-recommended-in-ai-search&quot;&gt;Obsero 融资公告&lt;/a&gt;（公司一手，自报，历史续报）。&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。历史趋势显示：Profound 的大额融资与 18 亿美元估值、Sitecore 收购 Scrunch、HubSpot 收购 XFunnel，均表明传统数字体验/营销平台正在通过投资或并购获得 AI 搜索可见度能力。Dealroom 还记录 First Answer 在 2026 年 11 月扩大 pre-seed 至约 16.63 万美元；该报道发表于 11 月 17 日，不属于本次 24 小时窗口，且为 Dealroom 单一报道。来源：&lt;a href=&quot;https://dealroom.co/news/173674-first-answer-adds-115k-to-pre-seed-to-chase-ai-search-visibility&quot;&gt;First Answer&lt;/a&gt;。可信度：中等；金额与轮次有明确披露，但缺少公司公告交叉验证。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;观察 Google AI Search 是否发布新的引用、代理或广告呈现变化，并把监测指标从排名扩展到引用率、推荐率和答案份额。&lt;/li&gt;
+&lt;li&gt;跟踪 Profound、Peec AI、Scrunch/并购后产品及 Obsero 的客户与收入验证；当前融资集中度高，需警惕“融资热度”与可持续预算之间的落差。&lt;/li&gt;
+&lt;li&gt;对品牌建立跨平台固定 prompt 样本，重复测量来源、实体一致性、推荐倾向和答案波动，避免把一次性模型回答当作 GEO 成效。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-11-25 至 2026-11-26（过去 24 小时）。&lt;/li&gt;
+&lt;li&gt;搜索后端：优先调用默认 web_search；SearXNG 多次超时，后端自动切换至可用的补充搜索能力。未重复尝试同一查询。&lt;/li&gt;
+&lt;li&gt;提取后端：web_extract，实际提取 4 个 URL：Google 官方 1、Dealroom 2、Obsero 公司公告 1。&lt;/li&gt;
+&lt;li&gt;失败与限制：SearXNG 连接超时；搜索结果含较多未来日期/历史续报和营销内容，未将其冒充窗口内新闻。未发现可独立核验的 2026-11-25 至 26 重大 GEO 动态。&lt;/li&gt;
+&lt;li&gt;交叉验证：Google 为官方一手来源；融资与行业规模主要依赖 Dealroom，Obsero 融资为公司自报，交叉验证不足。故今日结论以趋势判断为主，未给出新的融资/上市断言。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-25</title>
+    <link href="https://daily.localgpt.net/2026-11-25-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-25-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-25-geo-daily/</id>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-25</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;覆盖窗口：Asia/Singapore 2026-11-24 09:00 至 2026-11-25 09:00。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日摘要&lt;/h2&gt;
+&lt;p&gt;今日检索未获得足够高可信、可交叉验证的过去 24 小时 GEO 重大新增。搜索结果噪声较高，混入旧资料、泛 AI 页面和与 Generative Engine Optimization 无关的 GEO（基因表达数据库等）结果。因此不把未经核验的搜索摘要写成产品发布、算法变化或市场事实。今日 GEO 无重大新增，附趋势续报：品牌应继续把 AI 搜索可见度拆分为“被检索—被引用—被推荐—带来转化”四个阶段，而不是只看传统排名。&lt;/p&gt;
+&lt;h2 id=&quot;_2&quot;&gt;主要动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-ai&quot;&gt;1. AI 搜索产品变化：今日未确认新的官方公告&lt;/h3&gt;
+&lt;p&gt;搜索结果未提供可核验的 Google AI Overviews/AI Mode、ChatGPT Search、Perplexity、Claude、Gemini 或 Copilot 在过去 24 小时内的明确产品变更。OpenAI 首页显示近期产品与活动信息，但与 GEO 相关的当日更新无法从结果中确认，故不作延伸判断。
+来源：&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;2-geo&quot;&gt;2. GEO 方法论：从排名转向答案级可见度&lt;/h3&gt;
+&lt;p&gt;作为趋势续报，监测应至少记录品牌在不同问题、地区、模型和时间点上的出现率、引用率、引用来源类型、答案位置及事实准确率；单次人工提问不足以支撑策略结论。今日没有新的独立测量框架或案例研究达到可确认标准。
+来源：&lt;a href=&quot;https://www.google.com/&quot;&gt;Google&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 搜索质量信号：当前公开检索噪声偏高&lt;/h3&gt;
+&lt;p&gt;本次结果出现大量泛 AI 工具导航、历史文章和无关“GEO”页面，说明仅依赖宽泛关键词容易污染样本。实践上应优先锁定官方产品文档、公司公告、监管文件和可复核的高可信媒体，再进行跨域交叉验证。
+来源：&lt;a href=&quot;https://www.reuters.com/&quot;&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI 及相关 AI SEO/搜索可见度公司，本次搜索未得到足以确认融资、并购、IPO、估值或投资人观点的可靠一手来源。结论为“未确认”，不是“没有发生”。后续应优先查公司公告、投资机构公告、交易所/监管文件和高可信商业媒体。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;检查 Google Search Central、OpenAI、Perplexity 等官方产品页是否出现可核验的 AI 搜索与引用机制更新。&lt;/li&gt;
+&lt;li&gt;对 GEO 监测公司建立融资事件清单，区分“产品发布”与“融资/估值事实”，避免把营销页面当作资本市场信号。&lt;/li&gt;
+&lt;li&gt;将品牌监测报表改为按问题集、模型、地区和引用来源分层，保留时间序列以识别真实变化。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_4&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-11-24 09:00—2026-11-25 09:00。&lt;/li&gt;
+&lt;li&gt;搜索后端：可用 web_search；未启用额外 fallback。结果质量不足，但未继续重复相同查询，以遵守收敛规则。&lt;/li&gt;
+&lt;li&gt;查询语言：国际主题使用英文检索词；本次未检索中国市场专题。&lt;/li&gt;
+&lt;li&gt;失败与限制：结果存在明显噪声、泛化页面、旧内容和与 GEO 术语歧义相关的无关结果；未获得足够的当日一手页面来确认产品或资本市场事件。&lt;/li&gt;
+&lt;li&gt;来源数量：实际可引用的独立域名 3 个（openai.com、google.com、reuters.com）；均只作为入口或背景来源，不能支撑具体当日新闻。&lt;/li&gt;
+&lt;li&gt;交叉验证：不足；因此正文降低结论强度，不把搜索摘要或历史资料冒充过去 24 小时动态。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-24</title>
+    <link href="https://daily.localgpt.net/2026-11-24-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-24-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-24-geo-daily/</id>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-24</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;结论：今日 GEO 无重大新增，附趋势延续。过去 24 小时内，当前可用搜索结果未提供足以核验的 Google AI Overview/AI Mode、ChatGPT 搜索引用、Perplexity、Claude、Gemini 或 Bing/Copilot 重大产品变化；也未发现高可信 GEO 新兴公司融资、上市或并购新增。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;今日主要动态&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;过去 24 小时未确认主流 AI 搜索产品的重大公开变化。&lt;/strong&gt; 搜索结果主要返回 Google、OpenAI 与 Perplexity 官方入口，未出现可核验的当日公告。来源：&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI&lt;/a&gt;、&lt;a href=&quot;https://www.perplexity.ai/&quot;&gt;Perplexity&lt;/a&gt;、&lt;a href=&quot;https://search.google/&quot;&gt;Google Search&lt;/a&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;AI 搜索可见度仍应按“答案级曝光+引用质量”监测，而不是只看传统排名。&lt;/strong&gt; 这是趋势续报，不是过去 24 小时新闻；今天没有新增测量框架或官方指标可确认。来源：&lt;a href=&quot;https://www.perplexity.ai/hub&quot;&gt;Perplexity&lt;/a&gt;、&lt;a href=&quot;https://openai.com/&quot;&gt;OpenAI&lt;/a&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;资本市场/创业公司信号：未发现高可信新增融资、上市或并购动态。&lt;/strong&gt; 对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI、Goodie AI 等方向的检索没有返回可核验的一手交易公告；不应把旧融资或产品页面当作今日事件。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;继续观察 Google AI 搜索是否公开新的引用、可见度或站长测量信号。&lt;/li&gt;
+&lt;li&gt;核查 GEO 监测公司是否出现融资、并购或上市文件；优先以公司公告、交易所文件和 Reuters/TechCrunch 等高可信来源为准。&lt;/li&gt;
+&lt;li&gt;对重点品牌建立跨 ChatGPT、Perplexity、Google AI 搜索的同问题基线，记录答案出现率、引用域名和事实准确度。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。未检出可确认的融资、并购、IPO/上市、招股书、估值变化或投资人公开观点。由于搜索结果高度噪声化，不能据此判断市场没有交易，只能判断本轮检索未获得可核验新增。建议后续优先核验 Profound、Peec AI、AthenaHQ、Otterly.AI、Scrunch AI、Goodie AI，以及 Semrush、BrightEdge、Similarweb、Yext、Conductor、Botify 等相关公司的官方公告与监管文件。可信度：中低（无新增事件可交叉验证）。&lt;/p&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;检索窗口：&lt;/strong&gt; Asia/Singapore 2026-11-23 09:00 至 2026-11-24 09:00；日报日期为 2026-11-24。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;搜索后端：&lt;/strong&gt; 使用默认 &lt;code&gt;web_search&lt;/code&gt;；未获得可用的本地 SearXNG 暴露接口，也未调用其他补充后端。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fallback/失败：&lt;/strong&gt; 未发生网络连接错误，但结果相关性明显不足，出现 GEO 缩写歧义、旧内容、重复入口页和非目标结果；按规则停止重复搜索，未把噪声当作新闻。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;来源数量：&lt;/strong&gt; 详细核验来源 4 个官方入口/产品页面；没有成功提取可证明过去 24 小时具体变更的新闻或公告页面。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;交叉验证：&lt;/strong&gt; 不足。今日结论仅能确认“未获得高可信新增”，不能证明全球范围内绝对没有相关事件。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>GEO 早报 2026-11-23</title>
+    <link href="https://daily.localgpt.net/2026-11-23-geo-daily/" rel="alternate" type="text/html"/>
+    <link href="https://daily.localgpt.net/2026-11-23-geo-daily.md" rel="alternate" type="text/markdown"/>
+    <id>https://daily.localgpt.net/2026-11-23-geo-daily/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <author><name>James Zhan</name></author>
+    <summary>GEO 早报 2026-11-23</summary>
+    <content type="html">
+&lt;blockquote&gt;
+&lt;p&gt;结论：过去 24 小时未核验到足够可靠的 GEO 重大新增；以下为官方页面可确认的近期趋势续报，不将旧消息冒充当日新闻。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;_1&quot;&gt;重点动态&lt;/h2&gt;
+&lt;h3 id=&quot;1-perplexity-ai&quot;&gt;1. Perplexity 正把 AI 搜索能力产品化为可监测、可接入的基础设施&lt;/h3&gt;
+&lt;p&gt;Perplexity 官方博客近期公布 Monitor API，可通过 webhook 跟踪网页变化；同时推出 Orchestrator，提供统一计费与同模型故障切换。对 GEO 的直接意义是：品牌监测不再只看一次性回答，而会走向持续抓取、变化告警和多模型可见度评估。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api&quot;&gt;Monitor API&lt;/a&gt;、&lt;a href=&quot;https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference&quot;&gt;Orchestrator&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;2-ai&quot;&gt;2. AI 搜索优化的衡量口径继续从传统排名转向跨平台可见度&lt;/h3&gt;
+&lt;p&gt;Semrush 2026 AI Visibility Index 的官方摘要指出，英国与美国被 AI surfaced 的品牌和来源存在显著差异；在一个 AI 平台可见，并不保证在另一个平台可见。该趋势支持按平台、提示词、引用来源和地区拆分监测，而非用单一“AI 排名”替代 SEO。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://www.semrush.com/news/&quot;&gt;Semrush 2026 AI Visibility Index&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;3&quot;&gt;3. 主流模型厂商持续扩展答案引擎的研究与代理能力&lt;/h3&gt;
+&lt;p&gt;OpenAI 官方新闻页显示，近期持续发布模型、产品和内容合作动态；Perplexity 则在 11 月中旬发布 Frontier Research、Multiagent 等产品内容。对 GEO 团队而言，答案生成正在从单轮检索走向多步研究、交叉核验和代理执行，内容的可引用性、结构化证据与长期稳定性更重要。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://openai.com/news/&quot;&gt;OpenAI News&lt;/a&gt;、&lt;a href=&quot;https://blog.perplexity.ai/&quot;&gt;Perplexity Blog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;geo&quot;&gt;GEO 新兴公司融资与上市观察&lt;/h2&gt;
+&lt;p&gt;过去 24 小时未发现高可信新增融资/上市动态。已核验的相关资本市场趋势主要来自相邻 AI 基础设施而非 GEO 初创公司：Anthropic 官方页面显示其已提交拟议 IPO 的 S-1，并发布 IPO 路演动态；这属于历史续报，不能计入本日新增 GEO 融资或上市。对 Profound、AthenaHQ、Peec AI、Otterly.AI、Scrunch AI 等公司的新增融资、并购和估值，本次未获得足够可靠的一手确认。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;来源：&lt;a href=&quot;https://www.anthropic.com/news/s1-sec&quot;&gt;Anthropic S-1&lt;/a&gt;、&lt;a href=&quot;https://www.anthropic.com/news/roadshow-launch&quot;&gt;Anthropic IPO roadshow&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;可信度：Anthropic 官方来源高；与 GEO 初创公司的直接关联弱，不能据此推断其估值或融资。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;_2&quot;&gt;今天值得跟进&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;跟踪 Perplexity Monitor API 与其他 AI 可见度工具的告警、引用追踪和跨平台测量是否形成统一指标。&lt;/li&gt;
+&lt;li&gt;关注 Semrush、BrightEdge、Similarweb 等成熟 SEO/数据公司能否把 AI visibility 变成可量化、可归因的商业模块。&lt;/li&gt;
+&lt;li&gt;对 GEO 初创公司融资信息保持“公司公告/投资方公告/监管文件优先”，暂不采信未经交叉验证的媒体传闻。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;_3&quot;&gt;检索质量与来源说明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;检索窗口：Asia/Singapore 2026-11-22 09:00 至 2026-11-23 09:00。&lt;/li&gt;
+&lt;li&gt;后端：默认 web_search 共 5 次，均返回空结果；随后使用 web_extract 核验 Google Search、OpenAI、Perplexity、Anthropic 和 Semrush 官方页面。未使用中文泛搜；未发现可用的 Tavily 补充后端。&lt;/li&gt;
+&lt;li&gt;失败与限制：web_search 空结果，无法进行新闻索引层面的独立交叉检索；部分官方页面只提供近期列表，不能证明过去 24 小时没有未收录事件。&lt;/li&gt;
+&lt;li&gt;有效官方来源：5 个页面，另核验 4 个具体官方链接；主要来自 5 个独立域名/官方子域。交叉验证有限，本文对“无新增”采用保守表述。&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+</feed>
